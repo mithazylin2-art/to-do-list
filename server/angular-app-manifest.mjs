@@ -2,19 +2,19 @@
 export default {
   bootstrap: () => import('./main.server.mjs').then(m => m.default),
   inlineCriticalCss: true,
-  baseHref: '/',
+  baseHref: 'https://mithazylin2-art.github.io/to-do-list/',
   locale: undefined,
   routes: [
   {
     "renderMode": 2,
-    "route": "/"
+    "route": "/to-do-list"
   }
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    'index.csr.html': {size: 433, hash: '1f75484730cd659938b454cc844b856f42dfece5afdb3f8776e68dc4b570830f', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
-    'index.server.html': {size: 946, hash: '080289023fc148f103e61fa2b1b00e2add41355ffe571c841fcdbc8b5c7ca4bb', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
-    'index.html': {size: 21547, hash: '9114a7b2ef946e81575f4ecbc56aa5ec35936ecee4e774fbe0990724a9ef5a90', text: () => import('./assets-chunks/index_html.mjs').then(m => m.default)},
+    'index.csr.html': {size: 477, hash: 'fab3e677268267732f1266903fc80eb65ea7d72df8fad68922ad93b88edb8194', text: () => import('./assets-chunks/index_csr_html.mjs').then(m => m.default)},
+    'index.server.html': {size: 990, hash: 'aa095c2f5f9d097d42a7a4d1e103d915d2f39d13e2e2d1dd2227f672730ab249', text: () => import('./assets-chunks/index_server_html.mjs').then(m => m.default)},
+    'index.html': {size: 23514, hash: 'cf0a5e24431f1d7498a74368a9235d97642ac7a52c5d72f5fd488056679a454c', text: () => import('./assets-chunks/index_html.mjs').then(m => m.default)},
     'styles-5INURTSO.css': {size: 0, hash: 'menYUTfbRu8', text: () => import('./assets-chunks/styles-5INURTSO_css.mjs').then(m => m.default)}
   },
 };
